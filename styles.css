@@ -1,0 +1,399 @@
+/* ====================================================================== */
+/* 1. BASE E LAYOUT GENERALI (Passaggio al tema Chiaro e Pulito)         */
+/* ====================================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Grigio molto chiaro e accogliente */
+    color: #333; /* Testo scuro su sfondo chiaro */
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #ffffff; /* Bianco pulito */
+    color: #333; /* Testo scuro */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd; /* Bordo sottile e discreto */
+}
+
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: #333; /* Link scuri su sfondo chiaro */
+    text-decoration: none;
+    padding: 0 15px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    color: #007bff; /* Blu moderno come colore primario */
+}
+
+/* CONTENUTO PRINCIPALE */
+.content {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    min-height: 75vh;
+}
+.content h1 {
+    color: #007bff; /* Blu per i titoli */
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* PIÈ DI PAGINA (Footer più leggero) */
+footer {
+    background-color: #e9ecef; /* Grigio chiaro per il footer */
+    color: #555;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* ====================================================================== */
+/* 2. SCHEDE PRODOTTI (Stile Morbido e Arrotondato)                       */
+/* ====================================================================== */
+
+/* Griglia per le schede */
+.grid-confronto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px; 
+    padding: 30px 0;
+}
+
+/* Scheda Prodotto */
+.scheda-prodotto {
+    background-color: #ffffff; /* Bianco per le schede */
+    border: 1px solid #ddd; 
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px; /* Angoli molto arrotondati! */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Ombra leggera */
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.scheda-prodotto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Ombra più evidente all'hover */
+}
+
+.prodotto-img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* Dettagli della Scheda */
+.valutazione {
+    color: #ffd700; /* Giallo Oro per le stelle */
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.prezzo {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #dc3545; /* Rosso discreto per il prezzo (Attenzione!) */
+}
+
+/* Bottone di Affiliazione (Completamente arrotondato) */
+.affiliate-btn {
+    display: block;
+    background-color: #007bff; /* Blu come colore primario */
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 50px; /* Bottone a forma di pillola */
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+.affiliate-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Badge (SCELTA TOP) */
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745; /* Verde per enfasi */
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ====================================================================== */
+/* 3. MODULO DI CONTATTO (Stile Morbido)                                  */
+/* ====================================================================== */
+
+#contactForm {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff; /* Sfondo bianco per il modulo */
+    border-radius: 15px; /* Angoli arrotondati */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #007bff; /* Bordo blu */
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #007bff; /* Blu per le etichette */
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Angoli arrotondati per i campi input */
+    background-color: #f8f9fa; /* Grigio chiarissimo per i campi */
+    color: #333;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+input:focus, textarea:focus {
+    border-color: #007bff; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #007bff; /* Blu per il bottone di invio */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50px; /* Bottone di invio a pillola */
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+/* ====================================================================== */
+/* 4. SEZIONE DI APPROFONDIMENTO (top_accessori.html)                     */
+/* ====================================================================== */
+
+.approfondimento {
+    padding: 30px 0;
+    margin-top: 50px;
+    border-top: 2px solid #ddd;
+}
+
+/* Stile per le liste (Pro e Contro) */
+.lista-vantaggi {
+    list-style-type: none; 
+    padding: 0;
+}
+
+.lista-vantaggi li {
+    background-color: #ffffff; /* Sfondo bianco per gli elementi lista */
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px; /* Angoli leggermente arrotondati */
+    border-left: 5px solid #007bff; /* Bordo blu */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.lista-vantaggi strong {
+    color: #007bff; 
+    margin-right: 5px;
+}
+
+/* ====================================================================== */
+/* 5. MENU MOBILE E REATTIVITÀ (Non modificato, ma necessario)            */
+/* ====================================================================== */
+
+/* Nascondi il pulsante Hamburger su desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #333; /* Icona scura su sfondo chiaro */
+    font-size: 2em;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+    
+    #mainNav {
+        display: none; 
+        position: absolute;
+        top: 50px; /* Adattato all'altezza della navbar più piccola */
+        left: 0;
+        width: 100%;
+        background-color: #ffffff; /* Sfondo bianco per il menu mobile */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+        padding: 10px 0;
+    }
+
+    #mainNav a {
+        display: block; 
+        text-align: center;
+        padding: 15px 0;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    #mainNav a:last-child {
+        border-bottom: none;
+    }
+    
+    #mainNav.open {
+        display: block; 
+    }
+    
+    /* Reattività Griglia Prodotti */
+    .grid-confronto {
+        grid-template-columns: 1fr; /* 1 colonna su schermi piccoli */
+    }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+    .grid-confronto {
+        grid-template-columns: 1fr 1fr; /* 2 colonne su schermi medi */
+    }
+}
+/* --- STILI AGGIUNTIVI PER HOME E ABOUT --- */
+
+/* Sezione In Evidenza (Home) */
+.featured-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.featured-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.featured-card {
+    flex-grow: 1; /* Distribuisce uniformemente le card */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-decoration: none; /* Rimuove sottolineatura */
+    color: #333;
+    transition: transform 0.2s;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.featured-card h3 {
+    color: #007bff; /* Blu primario */
+    margin-top: 0;
+}
+
+/* Colori extra per differenziare le card */
+.second-color h3 { color: #28a745; }
+.third-color h3 { color: #dc3545; }
+
+/* Call to Action (Home) */
+.call-to-action {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin: 40px 0;
+}
+
+.cta-button {
+    background-color: white;
+    color: #007bff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 15px;
+    transition: background-color 0.2s;
+}
+.cta-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Dettagli Missione (About) */
+.mission-details {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Stile per la lista numerata */
+.process-list {
+    list-style-type: none; /* Rimuove i numeri di default */
+    counter-reset: my-counter;
+    padding: 0;
+}
+
+.process-list li {
+    counter-increment: my-counter;
+    background-color: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #28a745; /* Linea verde per i passi */
+    border-radius: 8px;
+    position: relative;
+    font-size: 1.1em;
+}
+
+/* Numerazione custom */
+.process-list li::before {
+    content: counter(my-counter);
+    background-color: #28a745;
+    color: white;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+/* Adattamento Mobile (Reattività per le card) */
+@media (max-width: 768px) {
+    .featured-cards {
+        flex-direction: column; /* Le card vanno in colonna su mobile */
+    }
+}
